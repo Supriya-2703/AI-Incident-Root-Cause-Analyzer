@@ -1,0 +1,8 @@
+2025-01-10 10:01:22 ERROR Database connection timeout
+2025-01-10 10:01:24 WARN CPU usage exceeded 95%
+2025-01-10 10:01:27 ERROR Kubernetes pod restarted
+2025-01-10 10:01:35 ERROR Redis cache unavailable
+2025-01-10 10:01:40 CRITICAL API gateway failed
+2025-01-10 10:01:21 INFO User login successful
+2025-01-10 10:01:25 WARNING CPU usage high
+2025-01-10 10:01:30 CRITICAL Database connection failed
