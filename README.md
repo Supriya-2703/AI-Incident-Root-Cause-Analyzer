@@ -2,7 +2,6 @@
 
 An AI-powered Incident Root Cause Analysis (RCA) system that automatically analyzes application and infrastructure logs, identifies potential root causes, classifies incident severity, and recommends remediation steps using Large Language Models (LLMs).
 
----
 
 ## 📌 Overview
 
@@ -10,7 +9,7 @@ Modern IT systems generate thousands of logs every day, making manual incident i
 
 The **AI Incident Root Cause Analyzer** automates this process by allowing users to upload log files through a simple web interface. The system analyzes the logs using an LLM, detects the probable root cause, assigns an incident severity level, and generates actionable recommendations.
 
----
+
 
 ## ✨ Features
 
@@ -24,11 +23,11 @@ The **AI Incident Root Cause Analyzer** automates this process by allowing users
 - 🎨 Interactive Streamlit User Interface
 - ⚡ Real-time log processing
 
----
+
 
 ## 🏗️ System Architecture
 
-```
+
           Log File
               │
               ▼
@@ -55,9 +54,9 @@ Severity Detection   Root Cause
               │
               ▼
  Streamlit Dashboard
-```
 
----
+
+
 
 # 🛠 Tech Stack
 
@@ -93,11 +92,11 @@ Severity Detection   Root Cause
 
 - Streamlit Download Button
 
----
+
 
 # 📁 Project Structure
 
-```
+
 AI-Incident-RCA/
 │
 ├── backend/
@@ -112,9 +111,9 @@ AI-Incident-RCA/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-```
 
----
+
+
 
 # ⚙️ Installation
 
@@ -126,7 +125,7 @@ git clone https://github.com/yourusername/AI-Incident-RCA.git
 cd AI-Incident-RCA
 ```
 
----
+
 
 ## 2️⃣ Create Virtual Environment
 
@@ -138,7 +137,7 @@ python -m venv venv
 venv\Scripts\activate
 ```
 
----
+
 
 ## 3️⃣ Install Dependencies
 
@@ -146,7 +145,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
----
+
 
 ## 4️⃣ Install Ollama
 
@@ -154,7 +153,7 @@ Download and install:
 
 https://ollama.com
 
----
+
 
 ## 5️⃣ Pull Llama Model
 
@@ -168,7 +167,7 @@ or
 ollama pull llama3.2
 ```
 
----
+
 
 ## 6️⃣ Start Ollama
 
@@ -176,7 +175,7 @@ ollama pull llama3.2
 ollama serve
 ```
 
----
+
 
 ## 7️⃣ Start Backend
 
@@ -296,11 +295,7 @@ Interested in:
 - AI Engineering
 
 GitHub:
-https://github.com/yourusername
+https://github.com/Supriya-2703
 
 LinkedIn:
-https://linkedin.com/in/yourprofile
-
----
-
-# ⭐ If you found this project useful, consider giving it a Star!
+https://www.linkedin.com/in/supriya-bhade
