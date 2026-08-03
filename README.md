@@ -3,7 +3,7 @@
 An AI-powered Incident Root Cause Analysis (RCA) system that automatically analyzes application and infrastructure logs, identifies potential root causes, classifies incident severity, and recommends remediation steps using Large Language Models (LLMs).
 
 
-## 📌 Overview
+# 📌 Overview
 
 Modern IT systems generate thousands of logs every day, making manual incident investigation time-consuming and error-prone.
 
@@ -11,7 +11,7 @@ The **AI Incident Root Cause Analyzer** automates this process by allowing users
 
 
 
-## ✨ Features
+# ✨ Features
 
 - 📂 Upload application or infrastructure log files
 - 🤖 AI-powered Root Cause Analysis using LLMs
@@ -25,7 +25,7 @@ The **AI Incident Root Cause Analyzer** automates this process by allowing users
 
 
 
-## 🏗️ System Architecture
+# 🏗️ System Architecture
 
 
           Log File
