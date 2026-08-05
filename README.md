@@ -3,7 +3,7 @@
 An AI-powered Incident Root Cause Analysis (RCA) system that automatically analyzes application and infrastructure logs, identifies potential root causes, classifies incident severity, and recommends remediation steps using Large Language Models (LLMs).
 
 
-# 📌 Overview
+## 📌 Overview
 
 Modern IT systems generate thousands of logs every day, making manual incident investigation time-consuming and error-prone.
 
@@ -11,7 +11,7 @@ The **AI Incident Root Cause Analyzer** automates this process by allowing users
 
 
 
-# ✨ Features
+## ✨ Features
 
 - 📂 Upload application or infrastructure log files
 - 🤖 AI-powered Root Cause Analysis using LLMs
@@ -25,7 +25,7 @@ The **AI Incident Root Cause Analyzer** automates this process by allowing users
 
 
 
-# 🏗️ System Architecture
+## 🏗️ System Architecture
 
 
           Log File
@@ -58,7 +58,7 @@ Severity Detection   Root Cause
 
 
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
 ### Programming Language
 
@@ -94,7 +94,7 @@ Severity Detection   Root Cause
 
 
 
-# 📁 Project Structure
+## 📁 Project Structure
 
 
 AI-Incident-RCA/
@@ -115,7 +115,7 @@ AI-Incident-RCA/
 
 
 
-# ⚙️ Installation
+## ⚙️ Installation
 
 ## 1️⃣ Clone Repository
 
@@ -207,7 +207,7 @@ http://localhost:8501
 
 ---
 
-# 🚀 Usage
+## 🚀 Usage
 
 1. Launch the Streamlit application.
 2. Upload a log file.
@@ -223,7 +223,7 @@ http://localhost:8501
 
 ---
 
-# 📊 Sample Output
+## 📊 Sample Output
 
 ### Severity
 
@@ -247,7 +247,7 @@ and optimize workload scheduling.
 
 ---
 
-# 📈 Future Enhancements
+## 📈 Future Enhancements
 
 - Multi-file log analysis
 - PDF Report Generation
@@ -263,7 +263,7 @@ and optimize workload scheduling.
 
 ---
 
-# 🎯 Learning Outcomes
+## 🎯 Learning Outcomes
 
 This project helped in gaining practical experience with:
 
@@ -280,7 +280,7 @@ This project helped in gaining practical experience with:
 
 ---
 
-# 👩‍💻 Author
+## 👩‍💻 Author
 
 **Supriya Bhade**
 
